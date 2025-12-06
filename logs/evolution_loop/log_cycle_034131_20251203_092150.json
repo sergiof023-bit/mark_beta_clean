@@ -1,0 +1,26 @@
+{
+  "cycle_index": 34131,
+  "timestamp": "2025-12-03 09:21:50",
+  "result": {
+    "status": "ok",
+    "profile_used": "MK0_META_SAFE_V1",
+    "score_target": 0.783,
+    "score_min": 0.6,
+    "score_max": 0.85,
+    "labs": {
+      "num_labs": 5,
+      "scores": [
+        0.8101,
+        0.7453,
+        0.8543,
+        0.7098,
+        0.7966
+      ],
+      "avg_score": 0.78322,
+      "best_score": 0.8543,
+      "hard_fail_rate": 0.0,
+      "high_hits_rate": 0.4
+    },
+    "safety_ok": true
+  }
+}

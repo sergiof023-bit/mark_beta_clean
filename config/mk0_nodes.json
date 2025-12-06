@@ -1,0 +1,22 @@
+{
+    "server_ip": "142.44.227.89",
+    "autodiscover": true,
+    "nodes": [
+        {"id": "minilab_01", "port": 9001},
+        {"id": "minilab_02", "port": 9002},
+        {"id": "minilab_03", "port": 9003},
+        {"id": "minilab_04", "port": 9004},
+        {"id": "minilab_05", "port": 9005},
+        {"id": "minilab_06", "port": 9006},
+        {"id": "minilab_07", "port": 9007},
+        {"id": "minilab_08", "port": 9008},
+        {"id": "minilab_09", "port": 9009},
+        {"id": "minilab_10", "port": 9010},
+        {"id": "minilab_11", "port": 9011},
+        {"id": "minilab_12", "port": 9012},
+        {"id": "minilab_13", "port": 9013},
+        {"id": "minilab_14", "port": 9014},
+        {"id": "minilab_15", "port": 9015},
+        {"id": "minilab_16", "port": 9016}
+    ]
+}

@@ -1,0 +1,16 @@
+minilab_01 9001
+minilab_02 9002
+minilab_03 9003
+minilab_04 9004
+minilab_05 9005
+minilab_06 9006
+minilab_07 9007
+minilab_08 9008
+minilab_09 9009
+minilab_10 9010
+minilab_11 9011
+minilab_12 9012
+minilab_13 9013
+minilab_14 9014
+minilab_15 9015
+minilab_16 9016
